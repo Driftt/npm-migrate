@@ -23,7 +23,7 @@
   "homepage": "https://github.com/necccc/npm-migrate#readme",
   "dependencies": {
     "async": "2.1.4",
-    "compressing": "1.1.0",
+    "compressing": "1.10.5",
     "graceful-fs": "4.1.11",
     "lodash.curry": "4.1.1",
     "mute": "2.0.6",
